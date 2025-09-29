@@ -1,0 +1,5 @@
+{
+  "name": "iLLUMINARI Hours Tracker",
+  "description": "A smart time punch clock application that allows users to clock in/out, assign tasks, edit entries, and generate weekly reports with AI-powered insights.",
+  "requestFramePermissions": []
+}
